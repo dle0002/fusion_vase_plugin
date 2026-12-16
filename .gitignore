@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+# test models / exports (kept locally)
+*.step
+*.stp
+*.stl
+# slicer preset exports (personal printer setup)
+*.bbscfg.zip
+*.json
+*.3mf
